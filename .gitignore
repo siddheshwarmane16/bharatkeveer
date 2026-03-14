@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.db
+army_letters.db
+output.log
+.DS_Store
